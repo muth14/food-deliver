@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: backend-node
+    env: docker
+    dockerfilePath: backend-node/Dockerfile
+    branch: main
+    plan: starter
+
+  - type: web
+    name: backend-python
+    env: docker
+    dockerfilePath: backend-python/Dockerfile
+    branch: main
+    plan: starter
+
+  - type: web
+    name: nginx
+    env: docker
+    dockerfilePath: nginx/Dockerfile
+    branch: main
+    plan: starter
+
+  - type: web
+    name: proxy
+    env: docker
+    dockerfilePath: proxy/Dockerfile
+    branch: main
+    plan: starter
+
+  - type: web
+    name: frontend
+    env: docker
+    dockerfilePath: frontend/Dockerfile
+    branch: main
+    plan: starter
